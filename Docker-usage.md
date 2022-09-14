@@ -92,7 +92,7 @@ Before do the first run, you need setting up Discord developer Application.
 
 for instructions, please visit:
 
-[Discord Setup](DISCORD.md)
+[Discord Setup](https://github.com/mswell/burnrecon/wiki/Configure-discord)
 
 ## **Please remember to add discord token on .secrets.toml**
 
