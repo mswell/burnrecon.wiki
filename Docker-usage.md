@@ -3,7 +3,7 @@
 ```bash
 docker-compose up -d
 
-docker exec -it burnrecon-app-1 python cli.py --help
+docker exec -it burnrecon_app python cli.py --help
 Usage: cli.py [OPTIONS] COMMAND [ARGS]...
 
 Options:
@@ -26,9 +26,9 @@ Commands:
 Enum subdomains:
 
 ```bash
-docker exec -it burnrecon-app-1 python cli.py enum -t hackerone -d hackerone.com
+docker exec -it burnrecon_app python cli.py enum -t hackerone -d hackerone.com
 
-docker exec -it burnrecon-app-1 python cli.py enum --help
+docker exec -it burnrecon_app python cli.py enum --help
 Usage: cli.py enum [OPTIONS]
 
   Enumerate subdomains.
@@ -42,9 +42,9 @@ Options:
 List subdomains:
 
 ```bash
-docker exec -it burnrecon-app-1 python cli.py list-subs -t hackerone
+docker exec -it burnrecon_app python cli.py list-subs -t hackerone
 
-docker exec -it burnrecon-app-1 python cli.py list-subs --help
+docker exec -it burnrecon_app python cli.py list-subs --help
 Usage: cli.py list-subs [OPTIONS]
 
   List all subdomains of a target.
@@ -57,9 +57,9 @@ Options:
 Test alive hosts:
 
 ```bash
-docker exec -it burnrecon-app-1 python cli.py alive-hosts -t hackerone
+docker exec -it burnrecon_app python cli.py alive-hosts -t hackerone
 
-docker exec -it burnrecon-app-1 python cli.py alive-hosts --help
+docker exec -it burnrecon_app python cli.py alive-hosts --help
 Usage: cli.py alive-hosts [OPTIONS]
 
   Check if subdomain is alive.
@@ -73,9 +73,9 @@ List alive urls:
 
 ```bash
 
-docker exec -it burnrecon-app-1 python cli.py list-urls -t hackerone
+docker exec -it burnrecon_app python cli.py list-urls -t hackerone
 
-docker exec -it burnrecon-app-1 python cli.py list-urls --help
+docker exec -it burnrecon_app python cli.py list-urls --help
 Usage: cli.py list-urls [OPTIONS]
 
   List all urls of a target.
@@ -97,7 +97,7 @@ for instructions, please visit:
 ## **Please remember to add discord token on .secrets.toml**
 
 ```bash
-docker exec -it burnrecon-app-1 python bot_discord.py
+docker exec -it burnrecon_app python bot_discord.py
 ```
 
 ----
